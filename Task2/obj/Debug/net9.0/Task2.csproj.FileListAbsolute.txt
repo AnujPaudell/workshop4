@@ -1,0 +1,14 @@
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\bin\Debug\net9.0\Task2.exe
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\bin\Debug\net9.0\Task2.deps.json
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\bin\Debug\net9.0\Task2.runtimeconfig.json
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\bin\Debug\net9.0\Task2.dll
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\bin\Debug\net9.0\Task2.pdb
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.dll
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\refint\Task2.dll
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.pdb
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\Task2.genruntimeconfig.cache
+C:\Users\Vivobook-Pro\Desktop\workshop4\Task2\obj\Debug\net9.0\ref\Task2.dll
